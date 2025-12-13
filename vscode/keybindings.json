@@ -1,0 +1,43 @@
+// Place your key bindings in this file to override the defaults
+[ 
+    {
+        "key": "ctrl+b",
+        "command":"-workbench.action.toggleSidebarVisibility"
+    },
+    {
+        "key": "ctrl+space h",
+        "command":"workbench.action.focusLeftGroup"
+    },
+    {
+        "key": "ctrl+space l",
+        "command":"workbench.action.focusRightGroup"
+    },
+    {
+        "key": "ctrl+space j",
+        "command":"workbench.action.focusBelowGroup"
+    },
+    {
+        "key": "ctrl+space k",
+        "command":"workbench.action.focusAboveGroup"
+    },
+    {
+        "key": "ctrl+space j k",
+        "command": "workbench.action.focusActiveEditorGroup",
+        "when": "editorTextFocus"
+    },
+    {
+        "key": "ctrl+space j j",
+        "command": "workbench.action.terminal.focus",
+        "when": "editorTextFocus"
+    },
+    {
+        "key": "ctrl+space j h",
+        "command": "workbench.view.explorer",
+        "when": "editorTextFocus"
+    },
+    {
+        "key": "ctrl+space j l",
+        "command": "workbench.action.focusActiveEditorGroup",
+        "when": "view == 'workbench.view.explorer'"
+    }
+]

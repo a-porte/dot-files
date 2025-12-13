@@ -1,0 +1,28 @@
+{
+    "files.watcherExclude": {
+      "**/.bloop": true,
+      "**/.metals": true
+    },
+    "telemetry.feedback.enabled": false,
+    "vim.easymotion": true,
+    "vim.incsearch": true,
+    "vim.hlsearch": true,
+    "vim.showcmd": true,
+  "vim.insertModeKeyBindings": [
+    {
+      "before": ["j", "k"],
+      "after": ["<Esc>"]
+    }
+  ],
+    "git.blame.editorDecoration.enabled": true,
+  // To improve performance
+  "extensions.experimental.affinity": {
+    "vscodevim.vim": 1
+  },
+  "files.autoSave": "afterDelay",
+  "files.autoSaveDelay": 1,
+  "explorer.confirmDelete": false,
+
+
+
+}
